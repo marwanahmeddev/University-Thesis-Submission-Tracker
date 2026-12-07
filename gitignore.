@@ -1,0 +1,16 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+
+# Build folders
+build/
+Debug/
+Release/
+
+# Visual Studio files
+.vs/
+
+# Temporary files
+*.tmp
+*.log
