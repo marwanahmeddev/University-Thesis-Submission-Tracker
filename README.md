@@ -43,7 +43,7 @@ The user can add, search, update, delete, review theses, and undo the last revis
 
 
 
-Tip: choose option 12 first to load sample data.
+
 
 ## Screenshots
 
