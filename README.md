@@ -37,9 +37,9 @@ The user can add, search, update, delete, review theses, and undo the last revis
 2. Open Visual Studio and create a new Empty C++ Project.
 3. Add main.cpp and all the .h files to the project.
 4. Build and run the program.
-5. Choose an option from the menu.
+   
 
-You can also compile it with g++:
+
 
 ```
 g++ main.cpp -o tracker
