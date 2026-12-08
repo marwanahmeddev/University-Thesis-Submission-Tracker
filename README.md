@@ -41,10 +41,7 @@ The user can add, search, update, delete, review theses, and undo the last revis
 
 
 
-```
-g++ main.cpp -o tracker
-./tracker
-```
+
 
 Tip: choose option 12 first to load sample data.
 
