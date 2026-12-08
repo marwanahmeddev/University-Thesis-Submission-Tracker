@@ -1,48 +1,108 @@
-University-Thesis-Submission-Tracker
-Course: CS212 - Data Structures (Idea 101)
-University: Misr University for Science and Technology (MUST)
-Section: 7170
+# 📚 University Thesis Submission Tracker
 
-About The Project
-This project is a C++ console program used to manage university thesis submissions.
-It helps users add, search, update, delete, undo revisions, and review thesis submissions using integrated data structures.
+![C++](https://img.shields.io/badge/Language-C%2B%2B-blue.svg)
+![Visual Studio](https://img.shields.io/badge/IDE-Visual%20Studio-purple.svg)
+![Course](https://img.shields.io/badge/Course-CS212%20Data%20Structures-green.svg)
 
-Data Structures Used
-Linked List: Stores thesis records dynamically and supports traversal, insertion, search, update, and deletion.
-Binary Search Tree (BST): Enables fast lookup by unique thesis ID and supports Inorder and Preorder traversals.
-Queue (FIFO): Organizes theses awaiting review in first-in, first-out order.
-Stack (LIFO): Saves revision history and supports undoing recent changes.
-Linear Search: Searches for theses sequentially by student name.
-Project Files
-main.cpp
-Thesis.h
-LinkedList.h
-Bst.h
-Queue.h
-Stack.h
-Search.h
-Project_report.pdf
-Screenshots.pdf
-test_cases.md
-README.md
-How to Run the Program
-Download or clone the project files from GitHub.
-Open the C++ project in Visual Studio.
-Build the solution.
-Run the program.
-Follow the instructions shown on the screen.
-Screenshots
-Screenshots.pdf contains execution and testing screenshots of the program while running and testing its features.
+| | |
+|---|---|
+| **Course** | CS212 - Data Structures (Idea 101) |
+| **University** | Misr University for Science and Technology (MUST) |
+| **Section** | 7170 |
 
-Project Report
-Project_report.pdf is included as a PDF file. It explains the problem definition, objectives, data structures, system features, implementation, testing, complexity analysis, team contributions, and conclusion.
+---
 
-Test Cases
-test_cases.md documents 30 test cases covering normal operations, empty structures, boundary/single-item cases, invalid inputs, and end-to-end integration.
+## 📖 About the Project
 
-Team Members
-Riham Ali (200082613)
-Marwan Ahmed (200082394)
-Youssef Adel (200077038)
-Mirna Maher (200077081)
-Abdelrahman Mohamed (200068484)
+A **C++ console application** for managing university thesis submissions.
+Users can **add, search, update, delete, undo revisions, and review** thesis submissions, all built on data structures that work together.
+
+---
+
+## 🧱 Data Structures Used
+
+| Data Structure | Purpose |
+|---|---|
+| **Linked List** | Stores thesis records dynamically and supports traversal, insertion, search, update, and deletion. |
+| **Binary Search Tree (BST)** | Fast lookup by unique thesis ID, with **Inorder** and **Preorder** traversals. |
+| **Queue (FIFO)** | Keeps theses awaiting review in first-in, first-out order. |
+| **Stack (LIFO)** | Saves revision history so recent changes can be undone. |
+| **Linear Search** | Searches for theses one by one by student name. |
+
+---
+
+## 📁 Project Files
+
+```
+University-Thesis-Submission-Tracker/
+├── main.cpp              # Program entry point and menu
+├── Thesis.h              # Thesis record structure
+├── LinkedList.h          # Linked List implementation
+├── Bst.h                 # Binary Search Tree implementation
+├── Queue.h               # Review Queue implementation
+├── Stack.h               # Revision history (Undo) Stack
+├── Search.h              # Linear Search by student name
+├── Project_report.pdf    # Full project report
+├── Screenshots.pdf       # Execution and testing screenshots
+├── test_cases.md         # 30 documented test cases
+└── README.md             # Project documentation
+```
+
+---
+
+## ▶️ How to Run the Program
+
+1. **Download or clone** the project from GitHub:
+   ```bash
+   git clone https://github.com/<your-username>/University-Thesis-Submission-Tracker.git
+   ```
+2. **Open** the C++ project in **Visual Studio**.
+3. **Build** the solution.
+4. **Run** the program.
+5. **Follow** the on-screen instructions.
+
+---
+
+## 🖼️ Screenshots
+
+[`Screenshots.pdf`](Screenshots.pdf) has screenshots of the program running and of its features being tested.
+
+---
+
+## 📄 Project Report
+
+[`Project_report.pdf`](Project_report.pdf) covers:
+
+- Problem definition
+- Objectives
+- Data structures
+- System features
+- Implementation
+- Testing
+- Complexity analysis
+- Team contributions
+- Conclusion
+
+---
+
+## ✅ Test Cases
+
+[`test_cases.md`](test_cases.md) documents **30 test cases** covering:
+
+- Normal operations
+- Empty structures
+- Boundary and single-item cases
+- Invalid inputs
+- End-to-end integration
+
+---
+
+## 👥 Team Members
+
+| Name | Student ID |
+|---|---|
+| Riham Ali | 200082613 |
+| Marwan Ahmed | 200082394 |
+| Youssef Adel | 200077038 |
+| Mirna Maher | 200077081 |
+| Abdelrahman Mohamed | 200068484 |
