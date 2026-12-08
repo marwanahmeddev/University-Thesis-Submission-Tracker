@@ -42,7 +42,7 @@ University-Thesis-Submission-Tracker/
 ├── Queue.h               # Review Queue implementation
 ├── Stack.h               # Revision history (Undo) Stack
 ├── Search.h              # Linear Search by student name
-├── Project_report.pdf    # Full project report
+├── Report.pdf            # Full project report
 ├── Screenshots.pdf       # Execution and testing screenshots
 ├── test_cases.md         # 30 documented test cases
 └── README.md             # Project documentation
