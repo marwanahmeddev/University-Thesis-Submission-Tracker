@@ -75,11 +75,11 @@ Screenshots/Screenshots.pdf has screenshots of the program while we were running
 
 ## Project Report
 
-Report/Report.pdf has the problem definition, objectives, data structures, system features, implementation, testing, complexity analysis, team contributions and conclusion.
+Report/Report.pdf has the problem definition, objectives, data structures, system features, implementation, testing, complexity analysis, team contributions and conclusion. The testing table is in the Appendix at the end of the report.
 
 ## Test Cases
 
-Tests/test_cases.pdf has 32 test cases for:
+Tests/test_cases.pdf has 35 test cases for:
 - normal operations
 - empty structures
 - boundary and single item cases
